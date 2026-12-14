@@ -1,0 +1,118 @@
+版本号：1.0.1
+维护者：tako
+更新时间：2026-12-14
+
+
+词条
+// 此区域区分大小写，用于翻译人名等专有名词
+
+
+通用词条
+// 此区域不区分大小写，用于翻译通用概念
+Don't forget your place, dog：别忘了自己的身份，狗东西
+young：年轻的
+Michael Kaiser = 米歇尔 凯撒
+Alexis Ness = 亚历克西斯 内斯
+Bastard München：拜塔慕尼黑
+Kaiser Impact：凯撒冲击
+Kaiser Impact: Magnus：凯撒冲击·皇帝
+Miracle：奇迹
+Prodigy：天才
+Genius：天才
+King：国王
+Emperor：皇帝
+Magician：魔法使
+Magic：魔法
+Ego：Ego
+Egoism：自我主义
+Striker：前锋
+Midfielder：中场
+Forward：前锋
+Assist：助攻
+Goal：进球
+Pass：传球
+Dribble：盘带
+Volley：凌空射门
+Metavision：超觉视野
+Chemical Reaction：化学反应
+Spatial Awareness：空间意识
+Direct Shot：直接射门
+Predator Eye：掠食者之眼
+Flow：FLOW／心流
+Egoist：利己主义者
+Crown：头顶／王冠
+Temple：太阳穴
+Jawline：下颌线
+Cheek：脸颊
+Cheekbone：颧骨
+Lashes：睫毛
+Iris：虹膜
+Pupil：瞳孔
+Fingertips：指尖
+Knuckles：指关节
+Collarbone：锁骨
+Throat：喉咙
+Wrist：手腕
+Waist：腰
+Hips：胯部
+Messy hair：凌乱的头发
+Tousled hair：蓬乱的头发
+Caress：轻抚
+Stroke：抚摸
+Brush：轻轻擦过
+Graze：擦过
+Trace：描摹
+Whisper：低语
+Murmur：喃喃低语
+Mutter：嘟囔
+Gaze：凝视
+Glance：瞥一眼
+Stare：盯着看
+Sigh：叹息
+Tremble：颤抖
+Flinch：瑟缩
+Nuzzle：依偎／蹭
+Lean into：靠向
+Pull away：抽离／退开
+Cling：紧紧依附
+Embrace：拥抱
+Devotion：忠诚／倾心
+Obsession：执念
+Longing：渴望／思念
+Yearning：强烈的渴望
+Desire：欲望
+Affection： affection／爱意
+Attachment：依恋
+Possessiveness：占有欲
+Jealousy：嫉妒
+Envy：羡慕／嫉妒
+Vulnerability：脆弱
+Fragility：易碎感
+Pride：骄傲
+Arrogance：傲慢
+Vanity：虚荣
+Ego：自我／Ego
+Self-worth：自我价值
+Rejection：拒绝
+Abandonment：抛弃
+Forgiveness：原谅
+Reconciliation：和解
+Your Majesty：陛下
+His Majesty：陛下
+My King：我的国王
+The King：国王
+The Magician：魔法使
+
+
+
+
+
+禁翻词条
+// 此区域区分大小写，用于保持原文
+EDGE
+HUSH
+"BanG Dream! Girl's Band Party! (Video Game)"
+
+正则表达式
+// 匹配德语中 "Wachmann" 的单数和复数形式
+\bWachm(?:ann|änner)\b: 守卫
